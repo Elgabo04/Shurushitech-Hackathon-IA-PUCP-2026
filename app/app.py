@@ -175,7 +175,7 @@ st.markdown("""
 """, unsafe_allow_html=True)
 
 st.title("YakuRiti 3K")
-st.markdown("##### Pronóstico Microclimático de Alta Resolución para la Cordillera Blanca")
+st.markdown("##### Pronóstico Microclimático para la Cordillera Blanca")
 st.markdown(
     "Sistema de **downscaling atmosférico con IA (27 km → 3 km)** para alerta temprana de heladas agrícolas, "
     "deshielo glaciar y vientos extremos en la **Cordillera Blanca (Áncash)**."
