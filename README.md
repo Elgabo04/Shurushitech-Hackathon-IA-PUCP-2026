@@ -1,8 +1,8 @@
-# YakuRiti 3K · Pronóstico Microclimático de Alta Resolución (Cordillera Blanca)
+# YakuRiti 3K · Pronóstico Microclimático (Cordillera Blanca)
 
 **Hackathon IA PUCP 2026** · Equipo: **[Shurushitech]**  
 **Integrantes:** [Angel Gabriel Gordillo Sosa], [Steven Junior Huillca Cusi]  
-**Video Pitch:** [Pegar enlace público de YouTube o Google Drive]
+**Video Pitch:** [https://youtu.be/npsdfKIYpyg?si=uf46Vxj6KRy9R5bU]
 
 ---
 
@@ -44,6 +44,8 @@ Está diseñado para ayudar a tomar decisiones preventivas en tiempo real a:
    # En Windows: .venv\Scripts\activate  |  En Linux/Mac: source .venv/bin/activate
    pip install -r requirements.txt
    ```
+   *(En caso de que falle la instalación masiva, instalar manualmente con: `pip install numpy pandas matplotlib requests torch streamlit`)*
+
 
 2. **Verificar archivos requeridos:**
    Asegúrate de contar con `data/static.npz` (descargable desde la pestaña *Data* de la competencia en Kaggle) y `models/modelo_final_v3.pt` (incluido en este repositorio).

@@ -2,7 +2,7 @@
 
 **Integrantes:** [Angel Gabriel Gordillo Sosa], [Steven Junior Huillca Cusi]
 **Producto:** Se ejecuta en local (ver instrucciones en `README.md`)
-**Video pitch:** [Pegar enlace público de YouTube o Google Drive]
+**Video pitch:** [https://youtu.be/npsdfKIYpyg?si=uf46Vxj6KRy9R5bU]
 
 ---
 
