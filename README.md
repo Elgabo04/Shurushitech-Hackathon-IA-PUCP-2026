@@ -38,8 +38,8 @@ Está diseñado para ayudar a tomar decisiones preventivas en tiempo real a:
 
 1. **Clonar el repositorio e instalar dependencias:**
    ```bash
-   git clone <https://github.com/Elgabo04/Shurushitech-Hackathon-IA-PUCP-2026.git>
-   cd <Shurushitech-Hackathon-IA-PUCP-2026>
+   git clone https://github.com/Elgabo04/Shurushitech-Hackathon-IA-PUCP-2026.git
+   cd Shurushitech-Hackathon-IA-PUCP-2026
    python -m venv .venv
    # En Windows: .venv\Scripts\activate  |  En Linux/Mac: source .venv/bin/activate
    pip install -r requirements.txt
